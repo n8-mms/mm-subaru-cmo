@@ -24,7 +24,7 @@
 <script type="text/babel">
 const { useState, useEffect, useRef } = React;
 
-/* ───────── DATA (Live scraped December 28, 2026) ───────── */
+/* ───────── DATA (Live scraped December 29, 2026) ───────── */
 const healthData = {
   performance: 0,
   accessibility: 0,
@@ -209,7 +209,7 @@ const socialPosts = [
 
 const terminalLines = [
   "$ MM Subaru Growth Agent v1.0 — Live Audit",
-  "> Last scan: December 28, 2026 4:43 PM",
+  "> Last scan: December 29, 2026 2:07 PM",
   "> Scraped markmillersubaru.com — 17 images, 54 internal links, 1476 words",
   "> - [CRITICAL] Mobile Performance: 0/100 — LCP N/A, FCP N/A, TBT N/A",
   "> - [WARNING] 1 images missing alt text out of 17 total",
@@ -229,27 +229,27 @@ const midtownHealthData = {
 const midtownSeoHealth = [
   {
     label: "Meta Title",
-    value: "0 chars",
+    value: "93 chars",
     pass: false
   },
   {
     label: "Meta Description",
-    value: "0 chars",
-    pass: false
+    value: "140 chars",
+    pass: true
   },
   {
     label: "Mobile Friendly",
-    value: "No",
-    pass: false
+    value: "Yes",
+    pass: true
   },
   {
     label: "H1 Tag",
-    value: "Missing!",
-    pass: false
+    value: "1 found",
+    pass: true
   },
   {
     label: "Images Missing Alt",
-    value: "0 of 0",
+    value: "0 of 58",
     pass: true
   },
   {
@@ -259,13 +259,13 @@ const midtownSeoHealth = [
   },
   {
     label: "Twitter Card",
-    value: "Missing",
-    pass: false
+    value: "summary",
+    pass: true
   },
   {
     label: "Structured Data",
-    value: "None",
-    pass: false
+    value: "WebSite",
+    pass: true
   },
   {
     label: "HTTPS",
@@ -274,8 +274,8 @@ const midtownSeoHealth = [
   },
   {
     label: "Canonical URL",
-    value: "Missing",
-    pass: false
+    value: "Set",
+    pass: true
   }
 ];
 const midtownCoreWebVitals = [
@@ -307,40 +307,51 @@ const midtownCoreWebVitals = [
 ];
 const midtownSeoIssues = [
   {
-    title: "Missing H1 Tag",
-    severity: "Critical",
-    category: "On-Page",
-    details: "LIVE DATA: Homepage has zero H1 tags."
-  },
-  {
     title: "Performance Score: 0 — Critical Page Speed Issues",
     severity: "Critical",
     category: "Performance",
     details: "LIVE DATA: Mobile Lighthouse performance is 0/100. FCP: N/A. LCP: N/A. TBT: N/A. Core Web Vitals assessment: FAILED."
-  },
-  {
-    title: "Missing Twitter Card Meta Tags",
-    severity: "Medium",
-    category: "Social",
-    details: "LIVE DATA: No twitter:card meta tag found. Open Graph tags are also incomplete. Adding Twitter Card tags would improve social sharing on X/Twitter."
   }
 ];
 const midtownPassedChecks = [
   {
+    title: "Meta Description",
+    desc: "140 chars — within optimal 70-160 range"
+  },
+  {
+    title: "Mobile Viewport",
+    desc: "Viewport meta tag configured"
+  },
+  {
     title: "HTTPS",
     desc: "Site is served over HTTPS"
+  },
+  {
+    title: "Canonical URL",
+    desc: "Set to https://www.markmillersubarumidtown.com/"
+  },
+  {
+    title: "Structured Data",
+    desc: "WebSite JSON-LD schema detected"
+  },
+  {
+    title: "Content Depth",
+    desc: "1803 words on homepage — above 300 minimum"
+  },
+  {
+    title: "Internal Links",
+    desc: "209 internal links found"
   }
 ];
 const midtownTerminalLines = [
   "$ MM Subaru Growth Agent v1.0 — Live Audit",
-  "> Last scan: December 28, 2026 4:43 PM",
-  "> Scraped markmillersubarumidtown.com — 0 images, 0 internal links, 0 words",
-  "> - [CRITICAL] No H1 tag on homepage.",
+  "> Last scan: December 29, 2026 2:07 PM",
+  "> Scraped markmillersubarumidtown.com — 58 images, 209 internal links, 1803 words",
   "> - [CRITICAL] Mobile Performance: 0/100 — LCP N/A, FCP N/A, TBT N/A",
-  "> - [WARNING] No Twitter Card meta tags — OG tags also missing",
-  "> - [PASS] Meta title (0 chars), description (0 chars), HTTPS, canonical URL",
+  "> - [PASS] Structured data: WebSite schema detected",
+  "> - [PASS] Meta title (93 chars), description (140 chars), HTTPS, canonical URL",
   "> - [PASS] Accessibility: 0 | Best Practices: 0 | SEO: 0",
-  "> 3 issues found. Ready for commands."
+  "> 1 issue found. Ready for commands."
 ];
 
 /* ───────── SOUTH TOWNE DATA ───────── */
@@ -353,27 +364,27 @@ const southtowneHealthData = {
 const southtowneSeoHealth = [
   {
     label: "Meta Title",
-    value: "0 chars",
+    value: "79 chars",
     pass: false
   },
   {
     label: "Meta Description",
-    value: "0 chars",
-    pass: false
+    value: "132 chars",
+    pass: true
   },
   {
     label: "Mobile Friendly",
-    value: "No",
-    pass: false
+    value: "Yes",
+    pass: true
   },
   {
     label: "H1 Tag",
-    value: "Missing!",
-    pass: false
+    value: "1 found",
+    pass: true
   },
   {
     label: "Images Missing Alt",
-    value: "0 of 0",
+    value: "0 of 58",
     pass: true
   },
   {
@@ -383,13 +394,13 @@ const southtowneSeoHealth = [
   },
   {
     label: "Twitter Card",
-    value: "Missing",
-    pass: false
+    value: "summary",
+    pass: true
   },
   {
     label: "Structured Data",
-    value: "None",
-    pass: false
+    value: "WebSite",
+    pass: true
   },
   {
     label: "HTTPS",
@@ -398,8 +409,8 @@ const southtowneSeoHealth = [
   },
   {
     label: "Canonical URL",
-    value: "Missing",
-    pass: false
+    value: "Set",
+    pass: true
   }
 ];
 const southtowneCoreWebVitals = [
@@ -431,40 +442,51 @@ const southtowneCoreWebVitals = [
 ];
 const southtowneSeoIssues = [
   {
-    title: "Missing H1 Tag",
-    severity: "Critical",
-    category: "On-Page",
-    details: "LIVE DATA: Homepage has zero H1 tags."
-  },
-  {
     title: "Performance Score: 0 — Critical Page Speed Issues",
     severity: "Critical",
     category: "Performance",
     details: "LIVE DATA: Mobile Lighthouse performance is 0/100. FCP: N/A. LCP: N/A. TBT: N/A. Core Web Vitals assessment: FAILED."
-  },
-  {
-    title: "Missing Twitter Card Meta Tags",
-    severity: "Medium",
-    category: "Social",
-    details: "LIVE DATA: No twitter:card meta tag found. Open Graph tags are also incomplete. Adding Twitter Card tags would improve social sharing on X/Twitter."
   }
 ];
 const southtownePassedChecks = [
   {
+    title: "Meta Description",
+    desc: "132 chars — within optimal 70-160 range"
+  },
+  {
+    title: "Mobile Viewport",
+    desc: "Viewport meta tag configured"
+  },
+  {
     title: "HTTPS",
     desc: "Site is served over HTTPS"
+  },
+  {
+    title: "Canonical URL",
+    desc: "Set to https://www.markmillersubarusouthtowne.com/"
+  },
+  {
+    title: "Structured Data",
+    desc: "WebSite JSON-LD schema detected"
+  },
+  {
+    title: "Content Depth",
+    desc: "1817 words on homepage — above 300 minimum"
+  },
+  {
+    title: "Internal Links",
+    desc: "211 internal links found"
   }
 ];
 const southtowneTerminalLines = [
   "$ MM Subaru Growth Agent v1.0 — Live Audit",
-  "> Last scan: December 28, 2026 4:43 PM",
-  "> Scraped markmillersubarusouthtowne.com — 0 images, 0 internal links, 0 words",
-  "> - [CRITICAL] No H1 tag on homepage.",
+  "> Last scan: December 29, 2026 2:07 PM",
+  "> Scraped markmillersubarusouthtowne.com — 58 images, 211 internal links, 1817 words",
   "> - [CRITICAL] Mobile Performance: 0/100 — LCP N/A, FCP N/A, TBT N/A",
-  "> - [WARNING] No Twitter Card meta tags — OG tags also missing",
-  "> - [PASS] Meta title (0 chars), description (0 chars), HTTPS, canonical URL",
+  "> - [PASS] Structured data: WebSite schema detected",
+  "> - [PASS] Meta title (79 chars), description (132 chars), HTTPS, canonical URL",
   "> - [PASS] Accessibility: 0 | Best Practices: 0 | SEO: 0",
-  "> 3 issues found. Ready for commands."
+  "> 1 issue found. Ready for commands."
 ];
 
 /* ───────── SUBARU DIGITAL ASSESSMENT SCORECARD ───────── */
